@@ -1,0 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#fff0b0"/>
+<stop offset=".5" stop-color="#c49742"/>
+<stop offset="1" stop-color="#79521c"/>
+</linearGradient>
+</defs>
+<rect width="900" height="600" rx="35" fill="#090909"/>
+<rect x="300" y="65" width="300" height="340" rx="35" fill="#171717" stroke="url(#gold)" stroke-width="5"/>
+<circle cx="450" cy="190" r="75" fill="none" stroke="url(#gold)" stroke-width="12"/>
+<path d="M410 190 L440 220 L495 155" fill="none" stroke="#f5d98b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="355" y="300" width="190" height="13" rx="6" fill="#c99b49"/>
+<rect x="380" y="335" width="140" height="9" rx="4" fill="#777"/>
+<text x="450" y="480" fill="url(#gold)" font-size="55" text-anchor="middle" font-family="Arial" font-weight="bold">INSPECTION</text>
+<text x="450" y="530" fill="#fff" font-size="27" text-anchor="middle" font-family="Arial" letter-spacing="8">RAVXX7</text>
+</svg>
