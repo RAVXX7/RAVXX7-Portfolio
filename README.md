@@ -1,2 +1,1 @@
-# RAVXX7-Portfolio
-Official portfolio of RAVXX7 | Android App Development, UI Design and Custom Mobile Solutions.
+الملف التعريفي الرسمي للمطور RAVXX7 | تطوير تطبيقات أندرويد، تصميم واجهات المستخدم، وبرمجة الحلول والتطبيقات المخصصة.
